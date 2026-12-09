@@ -1,4 +1,4 @@
-# Lisbon Airbnb Data Science & Machine Learning Project - End-To-End Project
+# Lisbon Airbnb Data Science & Machine Learning Project - End To End Project
 
 ## Overview
 
