@@ -1,0 +1,48 @@
+
+Statistical table extracted on November 18, 2026 (17:10:10)
+http://www.ine.pt
+
+
+
+Geographic localization (NUTS - 2024);Median house rental value of new lease agreements of household dwellings (2021 Methodology - ?/ m²) by Geographic localization (NUTS - 2024) -  Annual (1) ;
+;Data reference period;
+;2024;
+;?/ m² ;
+PT: Portugal;7,97;
+1: Continente;8;
+2: Região Autónoma dos Açores;5;
+3: Região Autónoma da Madeira;9,6;
+
+Median house rental value of new lease agreements of household dwellings (2021 Methodology - ?/ m²) by Geographic localization (NUTS - 2024) -  Annual - Statistics Portugal, House rental statistics at local level
+
+Note(s):
+(1) A new data series starting in 2020 is now available. Please see: <a href="http://www.ine.pt/xurl/ind/0014698"target="_blank">http://www.ine.pt/xurl/ind/0014698</a>
+
+
+
+This data last updated:june 27, 2025
+
+
+Table Metadata
+
+Median house rental value of new lease agreements of household dwellings (2021 Methodology - ?/ m²)
+Name;Median house rental value of new lease agreements of household dwellings (2021 Methodology - ?/ m²) by Geographic localization (NUTS - 2024) -  Annual
+Regularity;Annual
+Source;Statistics Portugal, House rental statistics at local level
+First available period;2020
+Last available period;2024
+Dimensions
+     Dimension 1;Data reference period
+     Dimension 2;Geographic localization (NUTS - 2024)
+Concepts
+     DWELLING;Separate and independent place which, by the way it was built, rebuilt, enlarged, transformed or is being used, is intended for housing with the condition that it is not being used for other purposes at the time of reference: by separate it is meant  that it is surrounded by conventional walls or other type, is covered and allows a person or group of persons to sleep, prepare meals or shelter from the weather separately from other members of the community; by independent it is meant that its occupants do not have to cross other accommodations to enter or leave the accommodation where they live.
+     REFERENCE PERIOD;Period to which the information refers and which may be a specific day or a time interval (month, fiscal year, calendar year, among others).
+     URBAN LEASE CONTRACT;Agreement by which one of party grants to the other the temporary enjoyment of an urban building, in whole or in part, throug payment.
+     HOUSEHOLD DWELLING ;Dwelling that is normally intended to accommodate only one family, on the condition that it is not being used for other purposes at the period of reference.
+     GROSS PRIVATE AREA;Total surface area measured by the outer perimeter and axes of the walls or other elements separating the building or part, including private enclosed balconies, private cellars and attics with the same use as the building or fraction.
+Definition;Median house rental value per m2 of new lease agreements dwellings for the reference period.
+Formule;
+Measure unit (symbol);Euro/ Square metre (?/ m²)
+Power of 10;0
+Observations;The Median house rental value per square meter is based on the house rental value registered in the first declarations of new lease agreements of family dwellings (Statement of Stamp Duty Model 2 - Communication of lease agreements) for urban buildings, with a monthly rent period, for which the purpose is permanent housing and the associated information from the Municipal Property Tax is defined as 'Housing' with a gross dwelling area between 20 m2 and 600 m2 and with a rent value between 100 ? and 4 000 ?.
+Last update date;27-Jun-2025
