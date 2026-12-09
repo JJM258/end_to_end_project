@@ -1,4 +1,4 @@
-# Lisbon Airbnb Data Science & Machine Learning Project - End to End Data Project
+# Lisbon Airbnb Data Science & Machine Learning Project - End-To-End Project
 
 ## Overview
 
@@ -50,166 +50,115 @@ Clean and prepare the raw datasets to ensure consistency and reliability.
 - Standardise data types and column names.
 - Clean numerical and categorical variables.
 - Handle malformed values and inconsistent records.
+- Prepare the datasets for integration and further analysis.
 
-Prepare the datasets for integration and further analysis.
-
-3 - Feature Engineering.ipynb
+### 3 - Feature Engineering.ipynb
 
 Transform the cleaned datasets and create additional features for analysis and machine learning.
 
-Integrate relevant datasets using appropriate identifiers and neighbourhood information.
+- Integrate relevant datasets using appropriate identifiers and neighbourhood information.
+- Extract and standardise Airbnb listing attributes.
+- Convert prices, bathrooms, accommodation capacity and other variables into appropriate numerical formats.
+- Extract amenities and create individual amenity indicators.
+- Calculate geographical distances between listings and Lisbon city centre.
+- Integrate neighbourhood-level rental price statistics.
+- Create additional analytical features, including price transformations and property characteristics.
+- Generate a consolidated listing features table for further analysis and machine learning.
 
-Extract and standardise Airbnb listing attributes.
-
-Convert prices, bathrooms, accommodation capacity and other variables into appropriate numerical formats.
-
-Extract amenities and create individual amenity indicators.
-
-Calculate geographical distances between listings and Lisbon city centre.
-
-Integrate neighbourhood-level rental price statistics.
-
-Create additional analytical features, including price transformations and property characteristics.
-
-Generate a consolidated listing features table for further analysis and machine learning.
-
-4 - Data Analysis.ipynb
+### 4 - Data Analysis.ipynb
 
 Perform exploratory data analysis to identify patterns, relationships and trends within the Lisbon Airbnb market.
 
 The analysis focuses on:
 
-Airbnb listing distribution across Lisbon neighbourhoods.
+- Airbnb listing distribution across Lisbon neighbourhoods.
+- Price distribution and differences between property types.
+- Relationship between accommodation capacity and listing prices.
+- Influence of amenities and property characteristics on pricing.
+- Host characteristics and listing performance.
+- Geographical distribution and distance from Lisbon city centre.
+- Relationship between location and Airbnb prices.
+- Comparison of Airbnb listing prices with residential rental price statistics.
+- Identification of neighbourhood-level patterns and market trends.
 
-Price distribution and differences between property types.
-
-Relationship between accommodation capacity and listing prices.
-
-Influence of amenities and property characteristics on pricing.
-
-Host characteristics and listing performance.
-
-Geographical distribution and distance from Lisbon city centre.
-
-Relationship between location and Airbnb prices.
-
-Comparison of Airbnb listing prices with residential rental price statistics.
-
-Identification of neighbourhood-level patterns and market trends.
-
-5 - ML Model and Evaluation Metrics.ipynb
+### 5 - ML Model and Evaluation Metrics.ipynb
 
 Develop and evaluate machine learning models using the engineered Airbnb listing features.
 
-Prepare the dataset for machine learning.
+- Prepare the dataset for machine learning.
+- Select relevant features for predictive modelling.
+- Define the target variable.
+- Split the data into training and testing datasets.
+- Train and evaluate machine learning models.
+- Compare model performance using appropriate evaluation metrics.
+- Analyse prediction errors and model performance.
+- Assess the effectiveness of the models in predicting Airbnb listing prices.
 
-Select relevant features for predictive modelling.
+## Technological Requirements
 
-Define the target variable.
+- **Apache Spark / PySpark** - Distributed data processing and transformation.
+- **Databricks** - Development environment for data engineering, ETL pipeline execution and machine learning.
+- **Unity Catalog** - Data organisation, storage and management using catalogs, schemas and volumes.
+- **Python** - Data manipulation, analysis, feature engineering and machine learning.
+- **SQL** - Data querying, validation and transformation.
+- **GitHub** - Version control and project documentation.
+- **Google Drive** - Hosting and distribution of larger datasets.
 
-Split the data into training and testing datasets.
+## How to Run (Recommended Option 1)
 
-Train and evaluate machine learning models.
+### Option 1 - Run the project directly in Databricks
 
-Compare model performance using appropriate evaluation metrics.
+1. Create a catalog called `end_to_end_catalog` in Databricks Unity Catalog.
+2. Create a schema called `end_to_end_schema`.
+3. Create a volume called `end_to_end_project_data`.
+4. Download the datasets available in the GitHub `data` folder.
+5. Download the remaining larger datasets using the Google Drive link provided above.
+6. Upload all the original datasets into the following Unity Catalog Volume:
 
-Analyse prediction errors and model performance.
+   `/Volumes/end_to_end_catalog/end_to_end_schema/end_to_end_project_data/`
 
-Assess the effectiveness of the models in predicting Airbnb listing prices.
+7. Open Databricks Workspace and import or create the five project notebooks.
+8. Run the notebooks in the correct order:
 
-Technological Requirements
+   1. `1 - Data Ingestion.ipynb`
+   2. `2 - Data Cleaning.ipynb`
+   3. `3 - Feature Engineering.ipynb`
+   4. `4 - Data Analysis.ipynb`
+   5. `5 - ML Model and Evaluation Metrics.ipynb`
 
-Apache Spark / PySpark - Distributed data processing and transformation.
+9. Ensure that each notebook completes successfully before proceeding to the next stage.
+10. Once the pipeline has finished, the resulting cleaned and transformed tables will be available in Unity Catalog for further analysis and machine learning.
 
-Databricks - Development environment for data engineering, ETL pipeline execution and machine learning.
+### Option 2 - Connect the GitHub repository to Databricks
 
-Unity Catalog - Data organisation, storage and management using catalogs, schemas and volumes.
+1. Open Databricks and click your user profile icon.
+2. Navigate to **Settings**.
+3. Under **User**, select **Linked accounts**.
+4. Open **Git integration** and connect your personal GitHub account.
+5. Open this GitHub repository and copy its HTTPS repository URL.
+6. In Databricks Workspace, select **Create → Git folder**.
+7. Select GitHub as the Git provider and paste the repository URL.
+8. Select the appropriate branch (usually `main`) and create the Git folder.
+9. Open the imported notebooks and configure the required Unity Catalog Volume.
+10. Download the larger datasets from the Google Drive link and combine them with the datasets available in the GitHub `data` folder.
+11. Upload all datasets into the Unity Catalog Volume.
+12. Run the five notebooks in the order specified in Option 1.
 
-Python - Data manipulation, analysis, feature engineering and machine learning.
+**Note:** Connecting the repository to Databricks automatically imports the notebooks and files stored in GitHub, but it does not automatically download the externally hosted datasets. These must be downloaded separately and uploaded into the Unity Catalog Volume.
 
-SQL - Data querying, validation and transformation.
-
-GitHub - Version control and project documentation.
-
-Google Drive - Hosting and distribution of larger datasets.
-
-How to Run (Recommended Option 1)
-
-Option 1 - Run the project directly in Databricks
-
-Create a catalog called end_to_end_catalog in Databricks Unity Catalog.
-
-Create a schema called end_to_end_schema.
-
-Create a volume called end_to_end_project_data.
-
-Download the datasets available in the GitHub data folder.
-
-Download the remaining larger datasets using the Google Drive link provided above.
-
-Upload all the original datasets into the following Unity Catalog Volume:
-
-/Volumes/end_to_end_catalog/end_to_end_schema/end_to_end_project_data/
-
-Open Databricks Workspace and import or create the five project notebooks.
-
-Run the notebooks in the correct order:
-
-1 - Data Ingestion.ipynb
-
-2 - Data Cleaning.ipynb
-
-3 - Feature Engineering.ipynb
-
-4 - Data Analysis.ipynb
-
-5 - ML Model and Evaluation Metrics.ipynb
-
-Ensure that each notebook completes successfully before proceeding to the next stage.
-
-Once the pipeline has finished, the resulting cleaned and transformed tables will be available in Unity Catalog for further analysis and machine learning.
-
-Option 2 - Connect the GitHub repository to Databricks
-
-Open Databricks and click your user profile icon.
-
-Navigate to Settings.
-
-Under User, select Linked accounts.
-
-Open Git integration and connect your personal GitHub account.
-
-Open this GitHub repository and copy its HTTPS repository URL.
-
-In Databricks Workspace, select Create → Git folder.
-
-Select GitHub as the Git provider and paste the repository URL.
-
-Select the appropriate branch (usually main) and create the Git folder.
-
-Open the imported notebooks and configure the required Unity Catalog Volume.
-
-Download the larger datasets from the Google Drive link and combine them with the datasets available in the GitHub data folder.
-
-Upload all datasets into the Unity Catalog Volume.
-
-Run the five notebooks in the order specified in Option 1.
-
-Note: Connecting the repository to Databricks automatically imports the notebooks and files stored in GitHub, but it does not automatically download the externally hosted datasets. These must be downloaded separately and uploaded into the Unity Catalog Volume.
-
-Data Sources
+## Data Sources
 
 The project combines publicly available Airbnb, geographic and residential rental market datasets.
 
-Inside Airbnb: Airbnb listing, calendar and review datasets.
-https://insideairbnb.com/get-the-data/
+- **Inside Airbnb:** Airbnb listing, calendar and review datasets.
+  https://insideairbnb.com/get-the-data/
 
-Instituto Nacional de Estatística (INE): Portuguese residential rental price statistics.
-https://www.ine.pt/
+- **Instituto Nacional de Estatística (INE):** Portuguese residential rental price statistics.
+  https://www.ine.pt/
 
-Lisbon Open Data: Geographic and neighbourhood information.
-https://dados.cm-lisboa.pt/
+- **Lisbon Open Data:** Geographic and neighbourhood information.
+  https://dados.cm-lisboa.pt/
 
-Author
+## Author
 
-JJM258
+**JJM258**
